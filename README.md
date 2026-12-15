@@ -1,6 +1,10 @@
 # Group card
 
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=custom-cards&repository=group-card&category=plugin)
+
 Is a simple card that expands a group to a list of entities to be used with `entities`, `glance`, etc. 
+
+<!-- ha-marketplace:exclude-start -->
 
 ## Installation
 
@@ -11,6 +15,8 @@ resources:
   url: /local/group-card.js
   type: module
 ```
+
+<!-- ha-marketplace:exclude-end -->
 
 ## Options
 
